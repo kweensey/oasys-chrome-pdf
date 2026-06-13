@@ -1,0 +1,38 @@
+{
+  "name": "oasys/chrome-pdf",
+  "description": "Minimal Chrome/Chromium PHP wrapper for generating PDF files from HTML using headless mode",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "pdf",
+    "html-to-pdf",
+    "chrome",
+    "chromium",
+    "headless-chrome",
+    "print-to-pdf",
+    "pdf-generator"
+  ],
+  "require": {
+    "php": "^8.2"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.0",
+    "phpdocumentor/phpdocumentor": "^3.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Oasys\\Pdf\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Oasys\\Pdf\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit",
+    "docs": "phpdoc -c phpdoc.xml.dist"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
